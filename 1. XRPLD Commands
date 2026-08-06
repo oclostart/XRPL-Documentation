@@ -2,32 +2,32 @@
 # SET ATTESTATION
 # DOWNGRADE THE VALIDATOR
 
-# MANUALLY UPDATE THE RIPPLED VERSION (SET)
+# MANUALLY UPDATE THE XRPLD VERSION (SET)
 ===========================================
 sudo apt -y update
-sudo apt -y upgrade rippled
+sudo apt -y upgrade xrpld  (sudo apt -y upgrade)
 sudo systemctl daemon-reload
-sudo systemctl restart rippled
+sudo systemctl restart xrpld
 
-# VIEW RIPPLED STATUS
+# VIEW XRPLD STATUS
 =====================
-sudo rippled server_info
+sudo xrpld server_info
 
-# RESTART RIPPLED SERVICE
+# RESTART XRPLD SERVICE
 =========================
-sudo systemctl restart rippled.service
+sudo systemctl restart xrpld.service
 
-# VIEW RIPPLED PEERS
+# VIEW XRPLD PEERS
 ====================
-sudo rippled peers
+sudo xrpld peers
 
-# OPEN THE RIPPLED CONFIG FILE
+# OPEN THE XRPLD CONFIG FILE
 ==============================
-sudo nano /etc/opt/ripple/rippled.cfg
+sudo nano /etc/xrpld/xrpld.cfg
 
 # OPEN THE VALIDATORS TEXT FILE
 =================================
-sudo nano /etc/opt/ripple/validators.txt
+sudo nano /etc/xrpld/validators.txt
 
 # EXMAPLES TO VOTE FOR AN AMENDMENT VIA THE CLI 
 ===============================================
