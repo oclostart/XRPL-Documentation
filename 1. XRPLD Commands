@@ -33,3 +33,6 @@ sudo nano /etc/xrpld/validators.txt
 ===============================================
 rippled feature SHAMapV2 reject
 rippled feature SHAMapV2 reject
+
+-
+sudo xrpld validators?
