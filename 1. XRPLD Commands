@@ -32,7 +32,7 @@ sudo nano /etc/xrpld/validators.txt
 # EXMAPLES TO VOTE FOR AN AMENDMENT VIA THE CLI 
 ===============================================
 rippled feature SHAMapV2 reject
-rippled feature SHAMapV2 reject
+rippled feature SHAMapV2 accept
 
 -
 sudo xrpld validators?
