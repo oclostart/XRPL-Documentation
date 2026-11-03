@@ -1,7 +1,7 @@
 
 #VIEW UBUNTU VERSION
 ====================
-lsb_release -a
+cat /etc/os-release
 
 # SSH TO THE VALIDATOR SERVER
 =============================
